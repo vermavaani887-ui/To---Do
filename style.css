@@ -1,0 +1,173 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #e9d5ff, #fce7f3);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 650px;
+    padding: 35px;
+    border-radius: 22px;
+    box-shadow: 0 10px 35px rgba(80, 40, 120, 0.15);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #7028a5;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #777;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 28px;
+}
+
+.stat {
+    background: #f5eaff;
+    padding: 16px 10px;
+    border-radius: 14px;
+    text-align: center;
+    flex: 1;
+}
+
+.stat h2 {
+    color: #762bb0;
+    font-size: 25px;
+}
+
+.stat p {
+    color: #777;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.input-area {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: 2px solid #ead8fa;
+    border-radius: 10px;
+    outline: none;
+    font-size: 15px;
+}
+
+input:focus {
+    border-color: #8b42bd;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+    padding: 12px 18px;
+    background: #8438b5;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #64258e;
+    transform: translateY(-2px);
+}
+
+#taskList {
+    list-style: none;
+}
+
+.task {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #faf6ff;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 12px;
+    border: 1px solid #eee0fa;
+}
+
+.task span {
+    flex: 1;
+    overflow-wrap: anywhere;
+    color: #444;
+}
+
+.task.done span {
+    text-decoration: line-through;
+    color: #999;
+}
+
+.task input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #8438b5;
+}
+
+.delete-btn {
+    background: #ffe4e6;
+    color: #dc3545;
+    padding: 8px 12px;
+}
+
+.delete-btn:hover {
+    background: #fecdd3;
+}
+
+.footer {
+    text-align: center;
+    color: #999;
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 22px 16px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    .input-area {
+        flex-direction: column;
+    }
+
+    .stats {
+        gap: 7px;
+    }
+
+    .stat p {
+        font-size: 11px;
+    }
+}
